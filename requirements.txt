@@ -1,0 +1,42 @@
+# ================================
+# CSIRO Biomass Prediction
+# Python Dependencies
+# ================================
+
+# Core ML / Deep Learning
+torch>=2.0
+torchvision>=0.15
+torchaudio>=2.0
+transformers>=4.30
+
+# Data & Numerics
+numpy>=1.23
+pandas>=2.0
+scikit-learn>=1.2
+
+# Computer Vision
+opencv-python>=4.7
+albumentations>=1.3
+Pillow>=9.5
+
+# Utilities
+tqdm>=4.65
+
+# Optional (visualization / experimentation)
+matplotlib>=3.7
+
+# --------------------------------
+# Notes:
+#
+# PyTorch installation:
+#   CPU-only:
+#     pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+#
+#   CUDA 11.8:
+#     pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#
+#   CUDA 12.1:
+#     pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+#
+# albumentations >= 1.3 is required for updated CoarseDropout
+# scikit-learn is used for StratifiedGroupKFold cross-validation
